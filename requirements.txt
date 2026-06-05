@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+PyJWT
+pandas
+scikit-learn
+numpy

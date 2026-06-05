@@ -1,0 +1,8 @@
+2026-06-01 12:42:08,570 - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2026-06-01 12:42:08,571 - [33mPress CTRL+C to quit[0m
+2026-06-01 12:42:08,584 -  * Restarting with stat
+2026-06-01 12:42:24,466 -  * Debugger is active!
+2026-06-01 12:42:24,485 -  * Debugger PIN: 267-828-503
+2026-06-01 00:53:31,022 - {'endpoint': '/predict', 'payload': {'area': 7420.0, 'bedrooms': 4, 'bathrooms': 2, 'stories': 3, 'mainroad': 1, 'guestroom': 0, 'basement': 0, 'hotwaterheating': 0, 'airconditioning': 1, 'parking': 2, 'prefarea': 1, 'furnishingstatus': 1}, 'response': {'predicted_price': 9100000.0}}
+2026-06-01 01:27:55,079 - {'endpoint': '/predict', 'payload': {'area': 7420.0, 'bedrooms': 4, 'bathrooms': 2, 'stories': 3, 'mainroad': 1, 'guestroom': 0, 'basement': 0, 'hotwaterheating': 0, 'airconditioning': 1, 'parking': 2, 'prefarea': 1, 'furnishingstatus': 0}, 'response': {'predicted_price': 9100000.0}}
